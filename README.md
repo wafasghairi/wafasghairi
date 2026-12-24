@@ -4,7 +4,7 @@
 
 [Portfolio](https://wafasghairi.github.io/) · [CV (PDF)](https://wafasghairi.github.io/Wafa-Sghairi-CV.pdf) · Tunis, Tunisia
 
-I am in the third year of a computer science degree, on the Business Intelligence track. My main interests are data warehousing, dashboards and ERP systems. I also founded RICORDI, a business that prints and sells personalised photo products, and led a team of five on its Odoo ERP deployment.
+I am in the third year of my Business Intelligence degree. My main interests are data warehousing, dashboards and ERP systems. I also founded RICORDI, a business that prints and sells personalised photo products, and led a team of five on its Odoo ERP deployment.
 
 ## Featured project
 
