@@ -1,10 +1,12 @@
 # Wafa Sghairi
 
-**Business Intelligence student at FSEGT, University of Tunis El Manar. I turn raw data into dashboards people can trust.**
+**Business Intelligence | Data, Software Development and ERP**
 
 [Portfolio](https://wafasghairi.github.io/) · [CV (PDF)](https://wafasghairi.github.io/Wafa-Sghairi-CV.pdf) · Tunis, Tunisia
 
-I am in the third year of my Business Intelligence degree. My main interests are data warehousing, dashboards and ERP systems. I also founded RICORDI, a business that prints and sells personalised photo products, and led a team of five on its Odoo ERP deployment.
+From data analysis to software development, I design digital solutions that meet real business needs. I study Business Intelligence at FSEGT, University of Tunis El Manar, where my training brings together data and AI, software development, ERP and management, networks and security.
+
+I am also the founder of RICORDI, a personalised photo products business, where I led a team of five on the Odoo ERP deployment.
 
 ## Featured project
 
