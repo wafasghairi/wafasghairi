@@ -14,8 +14,6 @@ I am also the founder of RICORDI, a personalised photo products business, where 
 
 A complete decision-support system for drinking water in Tunisia, built in a team of 10: 41 open-data files, a SQL Server warehouse, 45 DAX measures and a five-page Power BI dashboard.
 
-[![SONEDE BI dashboard](https://raw.githubusercontent.com/wafasghairi/sonede-bi/main/docs/images/01-kpi-globaux.png)](https://github.com/wafasghairi/sonede-bi)
-
 `SQL Server` `SSIS` `SSAS` `DAX` `Power BI`
 
 ## More projects
